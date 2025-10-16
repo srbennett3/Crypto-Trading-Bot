@@ -1,0 +1,13 @@
+strategy:
+  name: breakout
+  parameters:
+    lookback: 20
+    base_timeframe: 1m
+risk:
+  position_sizing: fixed_fraction
+  fraction_of_equity: 0.02
+  stop_loss_pct: 0.015
+  take_profit_pct: 0.03
+symbols:
+  - BTC/USDT:binance
+mode: paper

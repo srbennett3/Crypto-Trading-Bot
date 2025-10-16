@@ -1,0 +1,20 @@
+strategy:
+  name: rsi_mean_reversion
+  parameters:
+    rsi_period: 14
+    rsi_buy_threshold: 30
+    rsi_sell_threshold: 70
+    base_timeframe: 1m
+risk:
+  position_sizing: fixed_fraction
+  fraction_of_equity: 0.02
+  stop_loss_pct: 0.01
+  take_profit_pct: 0.02
+  trailing_stop_pct: 0.015
+execution:
+  order_type: limit
+  time_in_force: GTC
+  slippage_bps: 2
+symbols:
+  - BTC/USDT:binance
+mode: paper
